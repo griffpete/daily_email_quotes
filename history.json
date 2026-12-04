@@ -558,5 +558,15 @@
     "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
     "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
     "play_task": "Take Dani out to Snow Canyon for sunset tonight \u2014 no plan beyond that."
+  },
+  {
+    "date": "2026-12-04",
+    "sent_at": "2026-12-04T21:18:55+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "nfl",
+    "quote": "Every big freelance business was, at some point, just one person sending the first invoice.",
+    "work_task": "Update your portfolio with your most recent project, including the concrete result it delivered for the client.",
+    "play_task": "Look up where the Patriots, 49ers and Bengals each stand in their division right now."
   }
 ]
