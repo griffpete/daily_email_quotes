@@ -568,5 +568,15 @@
     "quote": "Every big freelance business was, at some point, just one person sending the first invoice.",
     "work_task": "Update your portfolio with your most recent project, including the concrete result it delivered for the client.",
     "play_task": "Look up where the Patriots, 49ers and Bengals each stand in their division right now."
+  },
+  {
+    "date": "2026-12-05",
+    "sent_at": "2026-12-05T21:04:27+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "chess",
+    "quote": "A finished, shipped project for a real client teaches you more than another week of polishing a side project.",
+    "work_task": "Ask one happy past client for a short testimonial or referral \u2014 then add it to your site.",
+    "play_task": "Pick one opening and learn only the first four moves and why they're played. Nothing deeper."
   }
 ]
