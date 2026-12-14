@@ -648,5 +648,15 @@
     "quote": "Every big freelance business was, at some point, just one person sending the first invoice.",
     "work_task": "Update your portfolio with your most recent project, including the concrete result it delivered for the client.",
     "play_task": "Catch whatever game is on tonight with Dani, phone face down."
+  },
+  {
+    "date": "2026-12-14",
+    "sent_at": "2026-12-14T04:05:46+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "dogs",
+    "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
+    "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
+    "play_task": "Work one dog on loose-leash walking for a single block \u2014 just that block, done well."
   }
 ]
