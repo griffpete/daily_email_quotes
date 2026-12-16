@@ -678,5 +678,15 @@
     "quote": "Momentum is a choice you make every morning before the inbox convinces you otherwise.",
     "work_task": "Block 90 minutes today for deep, billable client work with notifications off.",
     "play_task": "Spend tonight's session on V2s and V3s only, and climb each one twice. Volume now, grades later."
+  },
+  {
+    "date": "2026-12-16",
+    "sent_at": "2026-12-16T21:28:57+00:00",
+    "source": "fallback",
+    "work_track": "prizm",
+    "play_track": "chess",
+    "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
+    "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
+    "play_task": "Pick one opening and learn only the first four moves and why they're played. Nothing deeper."
   }
 ]
