@@ -688,5 +688,15 @@
     "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
     "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
     "play_task": "Pick one opening and learn only the first four moves and why they're played. Nothing deeper."
+  },
+  {
+    "date": "2026-12-17",
+    "sent_at": "2026-12-17T18:10:46+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "nfl",
+    "quote": "Consistency beats intensity \u2014 a little outreach every day compounds faster than a burst once a month.",
+    "work_task": "Write and send one cold outreach message to a business that could use your services.",
+    "play_task": "Check the Patriots' schedule and figure out which game this week you're actually going to sit down and watch."
   }
 ]
