@@ -718,5 +718,15 @@
     "quote": "The client you land this month started as a stranger you were willing to message first.",
     "work_task": "Publish one piece of content (post, case study, or thread) showcasing a recent project or lesson learned.",
     "play_task": "Text Dani and put one outdoor thing on the calendar for this weekend before the week fills up."
+  },
+  {
+    "date": "2026-12-20",
+    "sent_at": "2026-12-20T17:34:56+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "dogs",
+    "quote": "Momentum is a choice you make every morning before the inbox convinces you otherwise.",
+    "work_task": "Block 90 minutes today for deep, billable client work with notifications off.",
+    "play_task": "Take all three dogs on a new route tonight, somewhere none of you have walked before."
   }
 ]
