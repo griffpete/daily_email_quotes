@@ -798,5 +798,15 @@
     "quote": "Being the whole company means every skill you build compounds directly into your bank account.",
     "work_task": "Create a list of 20 new prospects that fit your ideal client profile and start reaching out.",
     "play_task": "Pick one lead climb at the gym well below your limit and climb it \u2014 the goal is the clipping, not the grade."
+  },
+  {
+    "date": "2026-12-28",
+    "sent_at": "2026-12-28T23:09:32+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "chess",
+    "quote": "The client you land this month started as a stranger you were willing to message first.",
+    "work_task": "Publish one piece of content (post, case study, or thread) showcasing a recent project or lesson learned.",
+    "play_task": "Play three rapid games tonight with one rule: before every move, check what your opponent's last move threatens."
   }
 ]
