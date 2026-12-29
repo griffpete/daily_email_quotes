@@ -808,5 +808,15 @@
     "quote": "The client you land this month started as a stranger you were willing to message first.",
     "work_task": "Publish one piece of content (post, case study, or thread) showcasing a recent project or lesson learned.",
     "play_task": "Play three rapid games tonight with one rule: before every move, check what your opponent's last move threatens."
+  },
+  {
+    "date": "2026-12-29",
+    "sent_at": "2026-12-29T20:35:42+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "nfl",
+    "quote": "You don't need a team, funding, or permission to build something valuable \u2014 you need one client and one job done well.",
+    "work_task": "Reach out to 5 past clients or contacts and ask if they know anyone who needs dev work right now.",
+    "play_task": "Catch whatever game is on tonight with Dani, phone face down."
   }
 ]
