@@ -828,5 +828,15 @@
     "quote": "Momentum is a choice you make every morning before the inbox convinces you otherwise.",
     "work_task": "Block 90 minutes today for deep, billable client work with notifications off.",
     "play_task": "Get to Contact Climbing Gym for an easy session \u2014 nothing hard, just time on the wall to get your hands used to it again."
+  },
+  {
+    "date": "2026-12-31",
+    "sent_at": "2026-12-31T20:22:03+00:00",
+    "source": "fallback",
+    "work_track": "prizm",
+    "play_track": "dani",
+    "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
+    "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
+    "play_task": "Text Dani and put one outdoor thing on the calendar for this weekend before the week fills up."
   }
 ]
