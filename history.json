@@ -838,5 +838,15 @@
     "quote": "The scoreboard for a solo shop is simple: did you talk to a potential client today?",
     "work_task": "Spend 30 minutes in a developer or founder community (forum, Slack, Discord) answering questions and mentioning what you build.",
     "play_task": "Text Dani and put one outdoor thing on the calendar for this weekend before the week fills up."
+  },
+  {
+    "date": "2027-01-01",
+    "sent_at": "2027-01-01T20:38:40+00:00",
+    "source": "fallback",
+    "work_track": "peregrine",
+    "play_track": "chess",
+    "quote": "Your rate isn't just about your time \u2014 it's about the risk and uncertainty you're taking off someone else's plate.",
+    "work_task": "Review your pricing page or rate sheet \u2014 pick one thing to raise, clarify, or simplify today.",
+    "play_task": "Do 15 minutes of puzzles, and on every one force yourself to find the opponent's best reply before you move."
   }
 ]
